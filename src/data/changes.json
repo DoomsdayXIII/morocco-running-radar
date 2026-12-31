@@ -1,0 +1,23 @@
+[
+ {
+  "id": "s1",
+  "eventId": "casa-downtown-2027",
+  "kind": "medal",
+  "message": "Casa Downtown Race: medal listed on the registration page",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "s2",
+  "eventId": "wecasablanca-10k-2027",
+  "kind": "date",
+  "message": "10KM WeCasablanca: organizers announced 6 June 2027",
+  "date": "2026-12-31"
+ },
+ {
+  "id": "s3",
+  "eventId": "casa-10k-16-2027",
+  "kind": "price",
+  "message": "16th 10KM Casablanca: price rises from 128 to 148 MAD on 1 January",
+  "date": "2026-12-31"
+ }
+]

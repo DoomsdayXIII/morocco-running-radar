@@ -1,0 +1,6 @@
+[
+ {"type":"listing","url":"https://sportevents.ma/","link":"/evenements/[a-z0-9-]+"},
+ {"type":"listing","url":"https://moov.ma/events","link":"/events/[a-z0-9-]+-\\d{8}"},
+ {"type":"listing","url":"https://www.inscription.racetimermorocco.com/","link":"/evenement/EVT\\d+[^\"'\\s]*"},
+ {"type":"listing","url":"https://visitcasablanca.ma/evenements/","link":"/evenements/[^\"'\\s]*(run|10km|marathon|course|trail)[^\"'\\s]*"}
+]

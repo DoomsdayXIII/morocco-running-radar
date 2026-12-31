@@ -1,0 +1,365 @@
+[
+ {
+  "id": "hay-mohammadi-10k-2027",
+  "name": "25ème édition du 10km de Hay Mohammadi",
+  "date": "2027-01-03",
+  "city": "Casablanca",
+  "venue": "Espace Bechar El Kheir, Hay Mohammadi",
+  "distances": [
+   {
+    "km": 10,
+    "label": "10 km"
+   }
+  ],
+  "fee": 120,
+  "deadline": "2027-01-02",
+  "regUrl": "https://www.inscription.racetimermorocco.com/evenement/EVT0086-25%C3%A8me-%C3%A9dition-du-10km-de-hay-mohammadi",
+  "sources": [
+   "https://www.inscription.racetimermorocco.com/evenement/EVT0086-25%C3%A8me-%C3%A9dition-du-10km-de-hay-mohammadi"
+  ],
+  "type": "road",
+  "medal": "unconfirmed",
+  "discovered": "2026-12-31",
+  "verification": "unverified"
+ },
+ {
+  "id": "casa-downtown-2027",
+  "name": "Casa Downtown Race, 3rd edition",
+  "date": "2027-01-10",
+  "city": "Casablanca",
+  "venue": "Boulevard Rachidi / Place Nevada",
+  "distances": [
+   {
+    "km": 5,
+    "label": "5 km"
+   },
+   {
+    "km": 10,
+    "label": "10 km"
+   }
+  ],
+  "fee": 170,
+  "deadline": "2027-01-06",
+  "regState": "open",
+  "age": "18+ for adult races (reported; not stated on the page rechecked)",
+  "medal": "confirmed",
+  "medalNote": "Medal listed among participant inclusions on the registration page.",
+  "organizer": "RUNITY",
+  "verification": "checked",
+  "verified": "2026-12-31",
+  "regUrl": "https://sportevents.ma/evenements/casa-downtown-race-6b1b1277a722c",
+  "website": "https://casadowntownrace.com/",
+  "sources": [
+   "https://sportevents.ma/evenements/casa-downtown-race-6b1b1277a722c",
+   "https://casadowntownrace.com/"
+  ],
+  "type": "road",
+  "discovered": "2026-12-31"
+ },
+ {
+  "id": "tamesna-semi-2027",
+  "name": "9ème Semi-Marathon International de Tamesna",
+  "date": "2027-01-10",
+  "city": "Tamesna",
+  "distances": [
+   {
+    "km": 10,
+    "label": "10 km"
+   },
+   {
+    "km": 21.0975,
+    "label": "Half-marathon"
+   }
+  ],
+  "fee": 150,
+  "deadline": "2027-01-04",
+  "age": "17+ (reported)",
+  "medal": "mentioned",
+  "medalNote": "Listed in the participant package as first reported; page not rechecked.",
+  "dateUnconfirmed": true,
+  "conflicts": [
+   "Marathons.com and Finishers list this race as 14 February 2027 (mid-February), not 10 January."
+  ],
+  "regUrl": "https://sportevents.ma/evenements/semi-marathon-tamesna-international-6b2c0c51ecaac",
+  "sources": [
+   "https://sportevents.ma/evenements/semi-marathon-tamesna-international-6b2c0c51ecaac",
+   "https://www.marathons.com/en/events/semi-marathon-tamesna-international_qPG3a"
+  ],
+  "type": "road",
+  "discovered": "2026-12-31",
+  "verification": "unverified"
+ },
+ {
+  "id": "marrakech-marathon-2027",
+  "name": "37ème Marathon International de Marrakech",
+  "date": "2027-01-31",
+  "city": "Marrakech",
+  "venue": "Avenue de la Ménara; 5 km from Koutoubia",
+  "distances": [
+   {
+    "km": 5,
+    "label": "5 km",
+    "date": "2027-01-30",
+    "start": "09:00"
+   },
+   {
+    "km": 21.0975,
+    "label": "Half-marathon",
+    "start": "08:30"
+   },
+   {
+    "km": 42.195,
+    "label": "Marathon",
+    "start": "07:00"
+   }
+  ],
+  "eligibility": "Medical certificate required for marathon and half (event rules). Time limits: marathon 5h30, half 3h.",
+  "verification": "partial",
+  "verified": "2026-12-31",
+  "conflicts": [
+   "One calendar (werun.world) shows 07:45 and 09:15 starts instead of 07:00 and 08:30."
+  ],
+  "regUrl": "https://www.marathonmarrakech.ma/registration",
+  "website": "https://www.marathonmarrakech.ma/info",
+  "sources": [
+   "https://www.marathonmarrakech.ma/regulation",
+   "https://www.marathons.com/fr/marathon/marathon-de-marrakech-2027-le-guide-de-la-37e-edition_14xg"
+  ],
+  "type": "road",
+  "medal": "unconfirmed",
+  "discovered": "2026-12-31"
+ },
+ {
+  "id": "rabat-marathon-2027",
+  "name": "10ème Marathon International de Rabat",
+  "date": "2027-04-11",
+  "city": "Rabat",
+  "distances": [
+   {
+    "km": 10,
+    "label": "10 km",
+    "fee": 200,
+    "age": "16+",
+    "start": "08:15"
+   },
+   {
+    "km": 21.0975,
+    "label": "Half-marathon",
+    "fee": 250,
+    "age": "18+",
+    "start": "08:00"
+   },
+   {
+    "km": 42.195,
+    "label": "Marathon",
+    "fee": 300,
+    "age": "18+",
+    "start": "08:00"
+   }
+  ],
+  "deadline": "2027-04-09",
+  "regState": "coming",
+  "verification": "partial",
+  "verified": "2026-12-31",
+  "organizer": "Fédération Royale Marocaine d’Athlétisme",
+  "feeNote": "Fees and deadline come from the first report and could not be confirmed.",
+  "conflicts": [
+   "A 28 November 2026 check found 2027 registration not open and 2027 fees unpublished.",
+   "Marathons.com lists 9 May 2027; the official site shows 11 April 2027."
+  ],
+  "website": "https://mirabat.ma/",
+  "regUrl": "https://www.inscription.racetimermorocco.com/evenement/EVT0090-9%C3%A8me-%C3%A9dition-du-marathon-international--de-rabat",
+  "sources": [
+   "https://mirabat.ma/",
+   "https://26weeks.ai/blog/races/marathon/rabat-international-marathon"
+  ],
+  "type": "road",
+  "medal": "unconfirmed",
+  "discovered": "2026-12-31"
+ },
+ {
+  "id": "casablancarun-2027",
+  "name": "CasablancaRun, 6th edition",
+  "date": "2027-04-17",
+  "endDate": "2027-04-18",
+  "city": "Casablanca",
+  "venue": "Seafront promenade, Hassan II Mosque",
+  "distances": [
+   {
+    "km": 5,
+    "label": "5 km"
+   },
+   {
+    "km": 10,
+    "label": "10 km"
+   },
+   {
+    "km": 15,
+    "label": "15 km"
+   }
+  ],
+  "fee": 125,
+  "medal": "mentioned",
+  "medalNote": "Listed by a secondary calendar only.",
+  "dateUnconfirmed": true,
+  "verification": "partial",
+  "verified": "2026-12-31",
+  "conflicts": [
+   "The organizer states the dates are subject to authorization."
+  ],
+  "website": "https://casablanca.run/",
+  "sources": [
+   "https://casablanca.run/",
+   "https://visitcasablanca.ma/evenements/casablancarun-casablanca-2027/"
+  ],
+  "type": "road",
+  "discovered": "2026-12-31"
+ },
+ {
+  "id": "wecasablanca-10k-2027",
+  "name": "10KM International by WeCasablanca",
+  "date": "2027-06-06",
+  "city": "Casablanca",
+  "distances": [
+   {
+    "km": 10,
+    "label": "10 km"
+   }
+  ],
+  "fee": 100,
+  "organizer": "Casablanca Events & Animation",
+  "verification": "partial",
+  "verified": "2026-12-31",
+  "conflicts": [
+   "17 June 2027 was also reported. Organizers announced 6 June 2027 (press reports, 30 Sept 2026)."
+  ],
+  "website": "https://visitcasablanca.ma/evenements/10km-international-by-wecasablanca-2027/",
+  "regUrl": "https://inscription.racetimermorocco.com/evenement/EVT0085-la-2%C3%A8me-%C3%A9dition-de-la-10km-international-by-wecasablanca",
+  "sources": [
+   "https://telquel.ma/instant-t/2026/10/01/casablanca-le-10km-international-by-wecasablanca-revient-pour-une-nouvelle-edition-le-6-juin-2027_2010836/",
+   "https://visitcasablanca.ma/evenements/10km-international-by-wecasablanca-2027/"
+  ],
+  "type": "road",
+  "medal": "unconfirmed",
+  "discovered": "2026-12-31"
+ },
+ {
+  "id": "casa-10k-16-2027",
+  "name": "16th 10KM International Casablanca",
+  "date": "2027-03-21",
+  "city": "Casablanca",
+  "distances": [
+   {
+    "km": 5,
+    "label": "5 km"
+   },
+   {
+    "km": 10,
+    "label": "10 km",
+    "start": "09:00"
+   }
+  ],
+  "fee": 128,
+  "age": "12+",
+  "verification": "partial",
+  "verified": "2026-12-31",
+  "feeNote": "Price tiers: 128 MAD to 31 Dec 2026, 148 MAD in January 2027, 158 MAD from 1 Feb. The page also shows 120 MAD; payment fees may apply.",
+  "website": "https://10kmcasablanca.ma/",
+  "regUrl": "https://www.10km-casablanca.com/inscription/4",
+  "sources": [
+   "https://10kmcasablanca.ma/"
+  ],
+  "type": "road",
+  "medal": "unconfirmed",
+  "discovered": "2026-12-31"
+ },
+ {
+  "id": "takerkoust-2027",
+  "name": "Trail Lac Lalla Takerkoust",
+  "date": "2027-01-24",
+  "city": "Lalla Takerkoust",
+  "type": "trail",
+  "terrain": "Mixed off-road: lake shore, hill tracks and village paths",
+  "distances": [
+   {
+    "km": 10,
+    "label": "10 km",
+    "gain": 160
+   },
+   {
+    "km": 21,
+    "label": "21 km",
+    "gain": 450
+   },
+   {
+    "km": 42,
+    "label": "42 km",
+    "gain": 1300
+   }
+  ],
+  "verification": "partial",
+  "verified": "2026-12-31",
+  "organizer": "Trail Maroc",
+  "conflicts": [
+   "The organizer shop shows 458 m D+ for the 21 km (450 m first reported)."
+  ],
+  "website": "https://www.trailmaroc.com/",
+  "sources": [
+   "https://www.trailmaroc.com/",
+   "https://boutique.trailmaroc.com/fr/2-accueil"
+  ],
+  "medal": "unconfirmed",
+  "discovered": "2026-12-31"
+ },
+ {
+  "id": "amizmiz-2027",
+  "name": "Ultra Trail Amizmiz",
+  "date": "2027-04-24",
+  "endDate": "2027-04-25",
+  "city": "Amizmiz",
+  "type": "trail",
+  "terrain": "Mountain trail, High Atlas: technical paths, forest, rocky sections",
+  "distances": [
+   {
+    "km": 42,
+    "label": "42 km",
+    "gain": 1850,
+    "date": "2027-04-24"
+   },
+   {
+    "km": 90,
+    "label": "90 km",
+    "gain": 4001,
+    "date": "2027-04-24",
+    "start": "04:00",
+    "fee": 1400
+   },
+   {
+    "km": 10,
+    "label": "10 km",
+    "gain": 570,
+    "date": "2027-04-25"
+   },
+   {
+    "km": 20,
+    "label": "20 km",
+    "gain": 839,
+    "date": "2027-04-25"
+   }
+  ],
+  "regState": "open",
+  "organizer": "Trail Maroc",
+  "verification": "partial",
+  "verified": "2026-12-31",
+  "conflicts": [
+   "The organizer lists a 20 km race; 21 km was first reported."
+  ],
+  "website": "https://www.trailmaroc.com/ultra-trail-amizmiz/presentation.html",
+  "regUrl": "https://www.trailmaroc.com/ultra-trail-amizmiz/presentation.html",
+  "sources": [
+   "https://www.trailmaroc.com/ultra-trail-amizmiz/presentation.html"
+  ],
+  "medal": "unconfirmed",
+  "discovered": "2026-12-31"
+ }
+]

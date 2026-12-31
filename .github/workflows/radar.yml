@@ -1,0 +1,30 @@
+name: Radar
+on:
+  schedule:
+    - cron: '0 8 * * *'   # 08:00 Casablanca (GMT): discover, then notify
+    - cron: '0 17 * * *'  # second check in the evening
+  workflow_dispatch:
+    inputs: { test: { description: 'Send a test notification only', type: boolean, default: false } }
+concurrency: radar
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      VAPID_PUBLIC_KEY: ${{ vars.VITE_VAPID_PUBLIC_KEY }}
+      VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+      VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+      APP_URL: ${{ vars.APP_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - if: ${{ vars.VITE_SUPABASE_URL != '' && !inputs.test }}
+        run: npm run discover
+        continue-on-error: true
+      - if: ${{ vars.VITE_SUPABASE_URL != '' }}
+        run: npm run notify -- ${{ inputs.test && '--test' || '' }}
