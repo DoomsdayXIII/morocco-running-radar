@@ -38,7 +38,7 @@ export function draw(c: CanvasRenderingContext2D, mood: Mood, t: number) {
   const y = 6 + jump + (mood === 'sleep' ? 1 : 0)
 
   // Subtle crimson aura behind wolf on intense states
-  if (party || mood === 'alert' || mood === 'pb') {
+  if (party || mood === 'alert') {
     c.fillStyle = 'rgba(217, 30, 42, 0.14)'
     c.fillRect(x - 3, y + 2, 26, 28)
   }
